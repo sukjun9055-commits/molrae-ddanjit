@@ -1,1 +1,32 @@
-{"background_color":"#fff3c4","description":"사무실에서 딴짓으로 포인트를 쌓다가 사장님 순찰이 오면 재빨리 일하는 척하는 직장인 공감 눈치 게임","display":"standalone","icons":[{"purpose":"any","sizes":"192x192","src":"icon-192.png","type":"image/png"},{"purpose":"any","sizes":"512x512","src":"icon-512.png","type":"image/png"},{"purpose":"maskable","sizes":"512x512","src":"icon-512.png","type":"image/png"}],"lang":"ko","name":"사장님 몰래 딴짓하기","orientation":"portrait","scope":"./","short_name":"딴짓하기","start_url":"./","theme_color":"#1d3a8f"}
+{
+  "background_color": "#fff3c4",
+  "description": "사무실에서 딴짓으로 포인트를 쌓다가 사장님 순찰이 오면 재빨리 일하는 척하는 직장인 공감 눈치 게임",
+  "display": "standalone",
+  "icons": [
+    {
+      "purpose": "any",
+      "sizes": "192x192",
+      "src": "icon-192.png",
+      "type": "image/png"
+    },
+    {
+      "purpose": "any",
+      "sizes": "512x512",
+      "src": "icon-512.png",
+      "type": "image/png"
+    },
+    {
+      "purpose": "maskable",
+      "sizes": "512x512",
+      "src": "icon-512.png",
+      "type": "image/png"
+    }
+  ],
+  "lang": "ko",
+  "name": "월급루팡 키우기",
+  "orientation": "portrait",
+  "scope": "./",
+  "short_name": "월급루팡 키우기",
+  "start_url": "./",
+  "theme_color": "#1d3a8f"
+}
